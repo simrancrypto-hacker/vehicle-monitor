@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+venv/
+raw_datasets/
+merged_dataset/
+yolo_dataset/
+data/
+models/
+output/
+*.mp4
+*.pt
