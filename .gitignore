@@ -1,0 +1,28 @@
+﻿@"
+# Datasets & Videos
+raw_datasets/
+datasets/
+data/
+test_videos/
+runs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large Model Weights
+weights/
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Keep demo GIF
+!demo.gif
+
+# Python & Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
